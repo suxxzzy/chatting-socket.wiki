@@ -1,8 +1,8 @@
-stacks 
+## stacks 
 
-frontend
-react, typescript
+### frontend
+- react, typescript
 
 
-backend
-nestJS, typescript, express, typeORM, cors
+### backend
+- nestJS, typescript, express, typeORM, cors
