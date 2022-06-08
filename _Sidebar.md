@@ -1,6 +1,6 @@
 - 기획
   - [Requirements]()
-  - [DB Schema](https://github.com/codestates/Pida/wiki/DB-Schema)
+  - [DB Schema]()
   - [WireFrame](https://www.figma.com/file/qFmk19fd9gpp7HN5CvhNfo/Untitled?node-id=0%3A1)
   - [API]()
   - [System Architecture]()
