@@ -1,5 +1,5 @@
 - 기획
-  - [Requirements]()
+  - [Requirements](https://github.com/suxxzzy/chatting-socket/wiki/Requirements)
   - [DB Schema]()
   - [WireFrame](https://www.figma.com/file/qFmk19fd9gpp7HN5CvhNfo/Untitled?node-id=0%3A1)
   - [API]()
